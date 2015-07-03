@@ -20,4 +20,6 @@ Retain 80% charge for up to 6 months when not in use, ready to use from the pack
 * **Dimensions**	Height: 44.5 mm, diameter: 10.5 mm
 * **Best before date**	Not applicable
 * **Common uses**	Cordless phones, digital cameras, MP3 players, hand held games, toys and games
-* **Also Known** as	HR03, LR03, MN2400, MICRO, 24A, 24AC, 4003, 824, AM4, E92, K3A, FR03, ND61R, R
+* **Also Known** as	HR03, LR03, MN2400, MICRO, 24A, 24AC, 4003, 824, AM4, E92, K3A, FR03, ND61R
+
+![](http://i288.photobucket.com/albums/ll200/wholesaleme/Web-Demo_pics/free-delivery-30-days-refunds.jpg)
